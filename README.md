@@ -164,8 +164,7 @@ CI runs the same steps on Node 20 with full test suite.
 
 [MIT](./LICENSE) © 2026 ZIVALIX™
 
-"ZIVALIX" and the ZIVALIX logo are trademarks of ZIVALIX™ and are not
-licensed under the MIT terms above.
+"ZIVALIX" and the ZIVALIX logo are trademarks and are not licensed under the MIT License.
 
 [zivalix.com](https://zivalix.com)
 
